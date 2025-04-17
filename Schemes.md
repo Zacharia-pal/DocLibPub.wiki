@@ -1,4 +1,4 @@
-### ✅ **Main Scheme Types in Jira:**
+### **Main Scheme Types in Jira:**
 
 | Scheme Type | Used For | Has Permissions? | Priority? |
 |-------------|----------|------------------|-----------|
