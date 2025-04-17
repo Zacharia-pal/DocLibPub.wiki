@@ -17,7 +17,7 @@ Welcome to the **DocLibPub** wiki! This space provides a deeper look into the fe
 ## 📬 Contact
 
 Feel free to reach out or follow updates on GitHub:
-- GitHub: [[Zacharia-pal](https://github.com/Zacharia-pal)](https://github.com/Zacharia-pal)
+- GitHub: [Zacharia-pal](https://github.com/Zacharia-pal)
 
 ---
 
